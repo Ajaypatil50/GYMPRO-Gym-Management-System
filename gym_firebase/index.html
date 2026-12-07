@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gym Management System</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="loginView" class="hidden">
+  <div class="loginHero">
+    <img class="bigLogo" src="logo.svg" alt="GymPro logo">
+    <h2>GYMPRO</h2>
+    <p>Members, plans, trainers and subscriptions in one place. Stronger every day. 💪</p>
+  </div>
+  <div class="loginBox"><div class="card login">
+    <h1>Admin Login</h1>
+    <div id="loginError" class="error hidden"></div>
+    <form id="loginForm">
+      <label>Email / Username <input id="loginId" required></label>
+      <label>Password <input id="loginPw" type="password" required></label>
+      <button class="btn">Login</button>
+    </form>
+    <p id="modeNote" class="note"></p>
+  </div></div>
+</section>
+
+<section id="appView" class="hidden">
+  <nav>
+    <span class="brand"><img class="logo" src="logo.svg" alt="">GYMPRO</span>
+    <a href="#" data-view="dashboard" class="on">Dashboard</a>
+    <a href="#" data-view="members">Members</a>
+    <a href="#" data-view="plans">Plans</a>
+    <a href="#" data-view="trainers">Trainers</a>
+    <a href="#" data-view="subscriptions">Subscriptions</a>
+    <a href="#" id="logoutBtn" class="right">Logout</a>
+  </nav>
+  <main id="view"></main>
+</section>
+
+<dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+<div id="toast" class="toast hidden"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
